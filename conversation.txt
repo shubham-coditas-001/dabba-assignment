@@ -60,3 +60,10 @@ User said: "set up git and github also"
 Decided: Local repository on branch main, with the documents as the first commit. The call transcript (.docx) stays out until D4 is answered.
 Changed: Added .gitattributes. Initialised git.
 Open: GitHub repository not created: the signed-in token only has read:packages. User must sign in with repo access and choose the owner (D1). Suggested: private.
+
+[2026-12-16] 7. GitHub repository created by the user
+Who: User and Claude
+User pasted GitHub's setup commands for https://github.com/shubham-coditas-001/dabba-assignment.git
+Decided: Use this repository (answers the location part of D1). Keep the existing history instead of running git init again.
+Changed: Added README.md and the remote "origin".
+Open: The repository is public, and these documents contain client names, quotes and business details. Not pushed until the user confirms.
