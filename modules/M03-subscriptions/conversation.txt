@@ -1,0 +1,9 @@
+CONVERSATION LOG: M03-subscriptions
+Append only. Newest entry at the bottom. Format and rules: see CLAUDE.md.
+
+[2026-12-16] Module created, documents written
+Who: User and Claude
+Asked: User asked to divide the whole requirement into modules, each with a consistent design.md, a specs.md that a sub-agent can code from, test cases that verify what was required, developed and changed, small unit tests for each API change, and a conversation file. User also asked to check, as an FDE, for anything missed before starting.
+Decided (proposed by Claude, not yet confirmed by user or client): Skips credit the wallet instead of extending the end date, so seat dates stay fixed. Seats are held 15 minutes during payment. Mid-month cancellation was missing from the requirements and is now included.
+Changed: design.md, specs.md, test-cases.md created. No code written.
+Open: Cutoff and emergency rule (2), bank or wallet (5), city and working days (7), trial (12), referral reward (13), one address per subscription (N2).

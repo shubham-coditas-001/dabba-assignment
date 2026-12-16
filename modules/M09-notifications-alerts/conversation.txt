@@ -1,0 +1,9 @@
+CONVERSATION LOG: M09-notifications-alerts
+Append only. Newest entry at the bottom. Format and rules: see CLAUDE.md.
+
+[2026-12-16] Module created, documents written
+Who: User and Claude
+Asked: User asked to divide the whole requirement into modules, each with a consistent design.md, a specs.md that a sub-agent can code from, test cases that verify what was required, developed and changed, small unit tests for each API change, and a conversation file. User also asked to check, as an FDE, for anything missed before starting.
+Decided (proposed by Claude, not yet confirmed by user or client): Alerts must fire before a deadline is missed. Rahul said: "we want to know about a problem before the customer calls us". One alert per cook, so the team is not flooded.
+Changed: design.md, specs.md, test-cases.md created. No code written.
+Open: Languages (N3). SMS and WhatsApp templates need provider approval.

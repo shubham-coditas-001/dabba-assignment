@@ -1,0 +1,9 @@
+CONVERSATION LOG: M08-issues-ratings
+Append only. Newest entry at the bottom. Format and rules: see CLAUDE.md.
+
+[2026-12-16] Module created, documents written
+Who: User and Claude
+Asked: User asked to divide the whole requirement into modules, each with a consistent design.md, a specs.md that a sub-agent can code from, test cases that verify what was required, developed and changed, small unit tests for each API change, and a conversation file. User also asked to check, as an FDE, for anything missed before starting.
+Decided (proposed by Claude, not yet confirmed by user or client): Compensate first, settle fault later from recorded times. The client asked for fairness: "whoever did the mistake should bare the cost". The system suggests fault and a person confirms it.
+Changed: design.md, specs.md, test-cases.md created. No code written.
+Open: Compensation amounts (8). Rider liability (9). Charging an unreachable customer (N1).

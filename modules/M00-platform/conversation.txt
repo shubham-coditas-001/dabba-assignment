@@ -1,0 +1,16 @@
+CONVERSATION LOG: M00-platform
+Append only. Newest entry at the bottom. Format and rules: see CLAUDE.md.
+
+[2026-12-16] Module created, documents written
+Who: User and Claude
+Asked: User asked to divide the whole requirement into modules, each with a consistent design.md, a specs.md that a sub-agent can code from, test cases that verify what was required, developed and changed, small unit tests for each API change, and a conversation file. User also asked to check, as an FDE, for anything missed before starting.
+Decided (proposed by Claude, not yet confirmed by user or client): Events go through an outbox so none is lost. Unconfirmed business values live in config so the client can change them without a release.
+Changed: design.md, specs.md, test-cases.md created. No code written.
+Open: Hosting provider and region.
+
+[2026-12-16] Release process added to M00
+Who: User and Claude
+Asked: Commit rules (after every module), deployment logs, pull requests and a deployment pipeline.
+Decided: M00 builds the pipeline (task 7). Rules are in docs/git-and-release.md.
+Changed: design.md section 1, specs.md section 5, test-cases.md (T14 to T17).
+Open: GitHub repository (D1), hosting (D2), reviewers and approver (D3).

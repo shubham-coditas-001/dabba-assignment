@@ -1,0 +1,9 @@
+CONVERSATION LOG: M12-rider-app
+Append only. Newest entry at the bottom. Format and rules: see CLAUDE.md.
+
+[2026-12-16] Module created, documents written
+Who: User and Claude
+Asked: User asked to divide the whole requirement into modules, each with a consistent design.md, a specs.md that a sub-agent can code from, test cases that verify what was required, developed and changed, small unit tests for each API change, and a conversation file. User also asked to check, as an FDE, for anything missed before starting.
+Decided (proposed by Claude, not yet confirmed by user or client): Every action is saved on the phone first, then synced. Mitul said the pilot app hangs in the IT park basement and the "rider doesn't know if it got marked or not", so each action shows one of three clear states.
+Changed: design.md, specs.md, test-cases.md created. No code written.
+Open: Own phones or company phones (9). Lowest phone model to support.

@@ -1,0 +1,9 @@
+CONVERSATION LOG: M06-delivery-boxes
+Append only. Newest entry at the bottom. Format and rules: see CLAUDE.md.
+
+[2026-12-16] Module created, documents written
+Who: User and Claude
+Asked: User asked to divide the whole requirement into modules, each with a consistent design.md, a specs.md that a sub-agent can code from, test cases that verify what was required, developed and changed, small unit tests for each API change, and a conversation file. User also asked to check, as an FDE, for anything missed before starting.
+Decided (proposed by Claude, not yet confirmed by user or client): The phone creates each event's ID, so retrying is always safe. Arrival at the kitchen is recorded, because Mitul said "rider will say kitchen gave late, kitchen will say rider came late". Conflicting events are kept for review, never dropped.
+Changed: design.md, specs.md, test-cases.md created. No code written.
+Open: Rider employment and liability (9). Box deposit or lost-box charge (10).

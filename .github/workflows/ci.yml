@@ -1,0 +1,35 @@
+# Stage 1 of docs/git-and-release.md.
+# The code steps start once M00 adds pnpm-lock.yaml. M00 also adds the security scan and deployment.
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check documents
+        run: node scripts/check-docs.mjs
+      - name: Install, lint, type check, test, build
+        if: hashFiles('pnpm-lock.yaml') != ''
+        run: |
+          corepack enable
+          pnpm install --frozen-lockfile
+          pnpm lint
+          pnpm typecheck
+          pnpm test
+          pnpm build
+      - name: Status report
+        if: always()
+        run: node scripts/status.mjs --print >> "$GITHUB_STEP_SUMMARY"

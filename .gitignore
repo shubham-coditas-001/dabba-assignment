@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+.expo/
+coverage/
+reports/
+*.log
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+# Names real people; see docs/git-and-release.md D4
+*.docx
